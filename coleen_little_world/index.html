@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21171b">
+  <title>A Little World for Coleen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">a little world <span>♡</span></a>
+    <div class="progress-track"><span id="progressFill"></span></div>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#hello" data-go="hello">hello</a><a href="#promise" data-go="promise">a little note</a><a href="#flowers" data-go="flowers">flowers</a><a href="#memories" data-go="memories">little things</a><a href="#letter" data-go="letter">letter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">A SMALL SURPRISE, MADE WITH CARE</p>
+      <h1>A little world<br><em>for Coleen.</em></h1>
+      <p class="hero-copy">Just because you deserve a little something beautiful today.</p>
+      <button class="pill-button" data-next="hello">Come on in <span>↘</span></button>
+      <div class="hero-foot"><span>MADE WITH A LITTLE EXTRA CARE</span><span>01 — 07</span></div>
+      <div class="floating-heart heart-one">♡</div><div class="floating-heart heart-two">✳</div>
+      <button class="chapter-next" data-next="promise">Next little surprise <span>↓</span></button>
+    </section>
+
+    <section class="section intro-section" id="hello">
+      <div class="section-number">01 / A WARM HELLO</div>
+      <div class="intro-layout">
+        <div>
+          <p class="eyebrow">HEY, YOU.</p>
+          <h2>Hi, <em>Coleen.</em></h2>
+        </div>
+        <div class="intro-text">
+          <p class="large-copy">I made a tiny corner of the internet just for you.</p>
+          <p>Nothing complicated. No big occasion. Just a little reminder that somewhere across the distance, someone thought of you and wanted to make you smile.</p>
+          <span class="signature">— from me, with care ♡</span>
+        </div>
+      </div>
+      <div class="thin-line"></div>
+      <p class="side-note">TAKE YOUR TIME. THIS LITTLE PLACE IS YOURS.</p>
+      <button class="chapter-next dark-next" data-next="promise">Continue <span>↓</span></button>
+    </section>
+
+    <section class="section promise-section" id="promise">
+      <div class="section-number">02 / A LITTLE PROMISE</div>
+      <div class="promise-card">
+        <span class="quote-mark">“</span>
+        <p class="eyebrow">A THOUGHT TO KEEP</p>
+        <h2>Some things are<br>better when they're<br><em>shared with you.</em></h2>
+        <p class="promise-caption">Even the smallest moments can feel special when the right person is part of them.</p>
+        <span class="card-star">✳</span>
+      </div>
+      <button class="chapter-next" data-next="flowers">There’s more <span>↓</span></button>
+    </section>
+
+    <section class="section flowers-section" id="flowers">
+      <div class="section-number">03 / THESE ARE FOR YOU</div>
+      <div class="center-heading">
+        <p class="eyebrow">A BOUQUET THAT NEVER FADES</p>
+        <h2>Picked just <em>for you.</em></h2>
+        <p>A little garden, delivered across the distance.</p>
+      </div>
+      <div class="bouquet-stage" aria-label="Illustrated bouquet of flowers">
+        <div class="flower f1"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+        <div class="flower f2"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+        <div class="flower f3"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+        <div class="flower f4"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+        <div class="flower f5"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+        <div class="stems"></div><div class="wrap-paper"></div><div class="ribbon"></div>
+      </div>
+      <p class="flower-caption">A flower for every little reason you make the world brighter.</p>
+      <button class="text-button" id="bloomButton">Make them bloom <span>✳</span></button>
+      <button class="chapter-next" data-next="memories">Keep going <span>↓</span></button>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-number">04 / LITTLE THINGS I TREASURE</div>
+      <div class="memory-heading">
+        <div><p class="eyebrow">EVEN FROM MILES AWAY</p><h2>The little <em>things.</em></h2></div>
+        <p>We may not have photos together yet, but that doesn't mean there aren't little things worth appreciating.</p>
+      </div>
+      <div class="distance-cards">
+        <button class="distance-card" type="button" aria-expanded="false">
+          <span class="distance-icon">✉</span>
+          <span class="distance-label">01 / THE LITTLE UPDATES</span>
+          <strong>A message from you.</strong>
+          <span class="distance-reveal">Somehow, even an ordinary update about your day can make mine a little better.</span>
+          <span class="tap-hint">TAP TO REVEAL ↗</span>
+        </button>
+        <button class="distance-card" type="button" aria-expanded="false">
+          <span class="distance-icon">☾</span>
+          <span class="distance-label">02 / ACROSS THE HOURS</span>
+          <strong>Our conversations.</strong>
+          <span class="distance-reveal">Different places, different time zones — still, it's nice when our days find a little room for each other.</span>
+          <span class="tap-hint">TAP TO REVEAL ↗</span>
+        </button>
+        <button class="distance-card" type="button" aria-expanded="false">
+          <span class="distance-icon">✧</span>
+          <span class="distance-label">03 / SOMEDAY</span>
+          <strong>A hello, not through a screen.</strong>
+          <span class="distance-reveal">Until that day comes, I'm glad we get to know each other one little moment at a time.</span>
+          <span class="tap-hint">TAP TO REVEAL ↗</span>
+        </button>
+      </div>
+      <p class="distance-footnote">NO SHARED PHOTOS NEEDED. SOME THINGS ARE STILL BEAUTIFUL AS THEY ARE.</p>
+      <button class="chapter-next dark-next" data-next="song">One more thing <span>↓</span></button>
+    </section>
+
+ 
+<section class="section song-section" id="song">
+  <div class="section-number">05 / A SONG FOR YOU</div>
+
+  <div class="song-content">
+
+    <div class="track-info">
+      <h3>More Than a Friend?</h3>
+      <p>88rising - Topic</p>
+    </div>
+
+    <div class="record">
+      <div class="record-label">
+        <span class="default-label">A SONG<br>FOR YOU ♡</span>
+        <img src="song-cover.png" alt="More Than a Friend? cover">
+      </div>
+    </div>
+
+    <div class="song-copy">
+      <p class="eyebrow">PRESS PLAY, THINK OF ME</p>
+
+      <h2>Maybe this song<br>will <em>say it better.</em></h2>
+      <p>A little song, playing just for you. ♡</p>
+
+      <audio id="songAudio" preload="metadata">
+        <source src="music/our-song.mp3" type="audio/mpeg">
+      </audio>
+
+      <button class="pill-button play-button" id="playButton">
+        Play our song <span>▶</span>
+      </button>
+
+      <p class="edit-hint">A little melody from me to you. ♡</p>
+
+      <button class="chapter-next" data-next="letter">
+        Continue <span>↓</span>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+    <section class="section letter-section" id="letter">
+      <div class="section-number">06 / ONE LAST THING</div>
+      <div class="letter-wrap">
+        <p class="eyebrow">A NOTE, JUST FOR YOU</p>
+        <h2>Before you <em>go...</em></h2>
+        <p class="letter-tease">There's one more thing I'd like you to read.</p>
+        <button class="pill-button" id="openLetter">Open your letter <span>♡</span></button>
+        <button class="chapter-next dark-next" data-next="ending">The last page <span>↓</span></button>
+      </div>
+      <div class="letter-overlay" id="letterOverlay" aria-hidden="true">
+        <div class="letter-paper">
+          <button class="close-letter" id="closeLetter" aria-label="Close letter">×</button>
+          <p class="eyebrow">TO COLEEN, WITH CARE</p>
+          <h2>Dear <em>Coleen,</em></h2>
+          <p>I know this is just a little website, but I hope it brings you a genuine smile.</p>
+          <p>I’m happy our paths crossed. Even with a little distance between us, I’m glad I get to know you, share moments with you, and have you as part of my little world.</p>
+          <p>No special occasion. No expectations. Just this, because you crossed my mind and I wanted you to know.</p>
+          <p class="letter-sign">Take care, always.<br><em>— yours, from afar ♡</em></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ending-section" id="ending">
+      <div class="section-number">07 / UNTIL NEXT TIME</div>
+      <div class="ending-content">
+        <span class="ending-flower">✿</span>
+        <p class="eyebrow">THAT'S ALL FOR NOW</p>
+        <h2>Sending a little<br><em>happiness</em> your way.</h2>
+        <p>Distance is just a detail. Have a lovely day, Coleen.</p>
+        <button class="chapter-next restart-button" data-next="home">Experience it again ↺</button>
+      </div>
+      <footer><span>MADE WITH ♡</span><span>FOR COLEEN · ALWAYS A LITTLE EXTRA</span></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
